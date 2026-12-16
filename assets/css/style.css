@@ -400,6 +400,8 @@ section.section-sm { padding: var(--section-py-sm) 0; }
   display: flex;
   align-items: center;
   flex-shrink: 0;
+  position: relative;
+  top: 20px;
 }
 .logo-img {
   height: 88px;
