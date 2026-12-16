@@ -208,7 +208,7 @@
 html { scroll-behavior: smooth; font-size: 16px; -webkit-text-size-adjust: 100%; }
 body {
   font-family: var(--font-body);
-  background: var(--cream);
+  background: linear-gradient(135deg, rgba(28, 18, 8, 0.85), rgba(192, 82, 42, 0.75)), url('/Web/assets/images/hero-pizza-oven.jpg') center/cover fixed no-repeat;
   color: var(--brown);
   line-height: 1.65;
   min-height: 100vh;
@@ -271,15 +271,15 @@ section.section-sm { padding: var(--section-py-sm) 0; }
 .mx-auto { margin: 0 auto; }
 
 /* 6. SECTION BACKGROUNDS */
-.bg-cream      { background: var(--cream); }
-.bg-cream-mid  { background: var(--cream-mid); }
-.bg-terracotta { background: var(--terracotta); color: var(--cream); }
-.bg-brown      { background: var(--brown); color: var(--cream); }
-.bg-white      { background: var(--white); }
+.bg-cream      { background: rgba(250, 246, 239, 0.95); }
+.bg-cream-mid  { background: rgba(244, 237, 224, 0.95); }
+.bg-terracotta { background: rgba(192, 82, 42, 0.95); color: var(--cream); }
+.bg-brown      { background: rgba(28, 18, 8, 0.95); color: var(--cream); }
+.bg-white      { background: rgba(255, 255, 255, 0.98); }
 
 /* Background for packages section with pizza oven image */
 .bg-pizza-menu {
-  background: linear-gradient(135deg, rgba(28, 18, 8, 0.85), rgba(192, 82, 42, 0.75)), url('/Web/assets/images/hero-pizza-oven.jpg') center/cover fixed no-repeat;
+  background: transparent;
   position: relative;
 }
 
@@ -502,7 +502,7 @@ section.section-sm { padding: var(--section-py-sm) 0; }
   align-items: center;
   position: relative;
   overflow: hidden;
-  background: linear-gradient(135deg, rgba(28, 18, 8, 0.7), rgba(192, 82, 42, 0.6)), url('/Web/assets/images/hero-pizza-oven.jpg') center/cover no-repeat;
+  background: transparent;
 }
 .hero-inner {
   display: grid;
