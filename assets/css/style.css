@@ -238,6 +238,12 @@ section.section-sm { padding: var(--section-py-sm) 0; }
 .bg-brown      { background: var(--brown); color: var(--cream); }
 .bg-white      { background: var(--white); }
 
+/* Background for packages section with pizza oven image */
+.bg-pizza-menu {
+  background: linear-gradient(135deg, rgba(28, 18, 8, 0.85), rgba(192, 82, 42, 0.75)), url('/Web/assets/images/hero-pizza-oven.jpg') center/cover fixed no-repeat;
+  position: relative;
+}
+
 /* 7. SECTION HEADINGS */
 .section-label {
   font-family: var(--font-body);
@@ -265,6 +271,17 @@ section.section-sm { padding: var(--section-py-sm) 0; }
 .section-head { max-width: 640px; }
 .section-head.centered { margin: 0 auto; text-align: center; }
 .section-head.centered .section-lead { margin: 0 auto; }
+
+/* Styling for sections with pizza background */
+.bg-pizza-menu .section-label {
+  color: rgba(250, 246, 239, 0.9);
+}
+.bg-pizza-menu .section-title {
+  color: var(--cream);
+}
+.bg-pizza-menu .section-lead {
+  color: rgba(250, 246, 239, 0.85);
+}
 
 /* 8. BUTTONS */
 .btn {
@@ -561,7 +578,7 @@ section.section-sm { padding: var(--section-py-sm) 0; }
   background: var(--white);
   border-radius: var(--radius-lg);
   padding: 36px 28px;
-  box-shadow: var(--shadow-xs);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
   border: 1.5px solid var(--cream-dark);
   transition: box-shadow var(--transition), transform var(--transition);
   display: flex;
@@ -569,11 +586,15 @@ section.section-sm { padding: var(--section-py-sm) 0; }
   gap: 16px;
   position: relative;
 }
-.package-card:hover { box-shadow: var(--shadow-md); transform: translateY(-3px); }
+.package-card:hover { box-shadow: 0 12px 48px rgba(0, 0, 0, 0.4); transform: translateY(-6px); }
 .package-card.featured {
   background: var(--terracotta);
   color: var(--cream);
   border-color: transparent;
+  box-shadow: 0 12px 48px rgba(192, 82, 42, 0.4);
+}
+.package-card.featured:hover {
+  box-shadow: 0 16px 64px rgba(192, 82, 42, 0.5);
 }
 .package-badge {
   position: absolute;
