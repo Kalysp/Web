@@ -453,6 +453,9 @@ section.section-sm { padding: var(--section-py-sm) 0; }
   cursor: pointer;
   background: none;
   border: none;
+  /* Matches the logo's 20px drop so the toggle lines up with it */
+  position: relative;
+  top: 20px;
 }
 .nav-toggle span {
   display: block;
