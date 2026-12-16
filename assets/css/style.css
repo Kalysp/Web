@@ -387,9 +387,9 @@ section.section-sm { padding: var(--section-py-sm) 0; }
 }
 .site-header.scrolled {
   box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
-  background: rgba(250, 246, 239, 0.55);
-  -webkit-backdrop-filter: blur(8px);
-          backdrop-filter: blur(8px);
+  background: rgba(250, 246, 239, 0.3);
+  -webkit-backdrop-filter: blur(4px);
+          backdrop-filter: blur(4px);
 }
 
 .nav-inner {
@@ -483,9 +483,9 @@ section.section-sm { padding: var(--section-py-sm) 0; }
   position: sticky;
   top: -24px;
   z-index: 1;
-  background: rgba(250, 246, 239, 0.6);
-  -webkit-backdrop-filter: blur(6px);
-          backdrop-filter: blur(6px);
+  background: rgba(250, 246, 239, 0.35);
+  -webkit-backdrop-filter: blur(4px);
+          backdrop-filter: blur(4px);
 }
 .mobile-nav-close {
   width: 40px; height: 40px;
