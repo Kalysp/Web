@@ -91,17 +91,32 @@
 }
 
 @keyframes pizzaBounce {
-  0%, 100% {
-    transform: translateY(0) rotate(0deg);
+  0% {
+    transform: translateY(0) rotateZ(0deg);
+  }
+  12% {
+    transform: translateY(-25px) rotateZ(45deg);
   }
   25% {
-    transform: translateY(-20px) rotate(-10deg);
+    transform: translateY(0) rotateZ(90deg);
+  }
+  37% {
+    transform: translateY(-20px) rotateZ(135deg);
   }
   50% {
-    transform: translateY(0) rotate(0deg);
+    transform: translateY(0) rotateZ(180deg);
+  }
+  62% {
+    transform: translateY(-25px) rotateZ(225deg);
   }
   75% {
-    transform: translateY(-15px) rotate(10deg);
+    transform: translateY(0) rotateZ(270deg);
+  }
+  87% {
+    transform: translateY(-20px) rotateZ(315deg);
+  }
+  100% {
+    transform: translateY(0) rotateZ(360deg);
   }
 }
 
