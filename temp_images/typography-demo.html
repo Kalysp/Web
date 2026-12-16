@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kaly's Pizzeria - Typography & Font Guide</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: #faf6ef;
+            color: #1c1208;
+            line-height: 1.65;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px;
+        }
+
+        header {
+            background: linear-gradient(135deg, #c0522a 0%, #9e4122 100%);
+            color: white;
+            padding: 60px 40px;
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        header h1 {
+            font-family: 'Fraunces', Georgia, serif;
+            font-size: 3rem;
+            margin-bottom: 12px;
+            font-weight: 500;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        section {
+            background: white;
+            border-radius: 12px;
+            padding: 40px;
+            margin-bottom: 32px;
+            box-shadow: 0 2px 10px rgba(28, 18, 8, 0.09);
+            border: 1.5px solid #ecdcc6;
+        }
+
+        section h2 {
+            font-family: 'Fraunces', Georgia, serif;
+            font-size: 1.75rem;
+            margin-bottom: 32px;
+            padding-bottom: 16px;
+            border-bottom: 2px solid #c0522a;
+            color: #c0522a;
+        }
+
+        .title-grid {
+            display: grid;
+            gap: 32px;
+        }
+
+        .title-item {
+            padding-bottom: 24px;
+            border-bottom: 1px solid #ecdcc6;
+        }
+
+        .title-item:last-child {
+            border-bottom: none;
+        }
+
+        .title-label {
+            font-size: 0.75rem;
+            font-weight: 600;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #c0522a;
+            margin-bottom: 8px;
+            display: block;
+        }
+
+        .title-example {
+            font-family: 'Fraunces', Georgia, serif;
+            margin-bottom: 8px;
+            line-height: 1.2;
+            color: #1c1208;
+        }
+
+        .title-specs {
+            font-size: 0.85rem;
+            color: #7a5c3a;
+            font-family: 'Courier New', monospace;
+            background: #faf6ef;
+            padding: 10px 12px;
+            border-radius: 6px;
+            margin-top: 8px;
+        }
+
+        .text-grid {
+            display: grid;
+            gap: 24px;
+        }
+
+        .text-item {
+            padding: 20px;
+            background: #faf6ef;
+            border-radius: 8px;
+            border-left: 3px solid #c0522a;
+        }
+
+        .text-label {
+            font-size: 0.75rem;
+            font-weight: 600;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: #c0522a;
+            margin-bottom: 8px;
+            display: block;
+        }
+
+        .text-example {
+            margin-bottom: 8px;
+            color: #1c1208;
+        }
+
+        .text-specs {
+            font-size: 0.75rem;
+            color: #7a5c3a;
+            font-family: 'Courier New', monospace;
+        }
+
+        /* Title Sizes */
+        .h1-size { font-size: clamp(2.5rem, 5.5vw, 4rem); font-weight: 500; }
+        .h2-size { font-size: clamp(1.75rem, 4vw, 2.75rem); font-weight: 500; }
+        .h3-size { font-size: 1.75rem; font-weight: 500; }
+        .h4-size { font-size: 1.5rem; font-weight: 500; }
+        .h5-size { font-size: 1.25rem; font-weight: 500; }
+        .h6-size { font-size: 1.1rem; font-weight: 600; }
+        .h7-size { font-size: 1rem; font-weight: 600; }
+        .h8-size { font-size: 0.95rem; font-weight: 600; }
+        .h9-size { font-size: 0.9rem; font-weight: 600; }
+        .h10-size { font-size: 0.85rem; font-weight: 600; }
+
+        /* Text Styles */
+        .text-lg { font-size: 1.1rem; line-height: 1.7; }
+        .text-base { font-size: 1rem; line-height: 1.65; }
+        .text-sm { font-size: 0.875rem; line-height: 1.6; }
+        .text-xs { font-size: 0.75rem; line-height: 1.5; }
+
+        .text-normal { font-weight: 400; }
+        .text-medium { font-weight: 500; }
+        .text-semibold { font-weight: 600; }
+        .text-bold { font-weight: 700; }
+
+        /* Colors */
+        .color-brown { color: #1c1208; }
+        .color-brown-mid { color: #3d2910; }
+        .color-brown-light { color: #7a5c3a; }
+        .color-terracotta { color: #c0522a; }
+        .color-cream { color: #faf6ef; background: #3d2910; padding: 2px 6px; border-radius: 4px; }
+
+        .color-swatch {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            margin: 8px 12px 8px 0;
+            padding: 12px;
+            background: white;
+            border-radius: 8px;
+            border: 1px solid #ecdcc6;
+        }
+
+        .color-box {
+            width: 50px;
+            height: 50px;
+            border-radius: 6px;
+            border: 1px solid #ecdcc6;
+        }
+
+        .color-info {
+            font-size: 0.85rem;
+        }
+
+        .color-info-name {
+            font-weight: 600;
+            color: #1c1208;
+            display: block;
+        }
+
+        .color-info-hex {
+            font-family: 'Courier New', monospace;
+            color: #7a5c3a;
+            font-size: 0.8rem;
+        }
+
+        .italic-example {
+            font-style: italic;
+        }
+
+        .font-family-serif {
+            font-family: 'Fraunces', Georgia, 'Times New Roman', serif;
+        }
+
+        .font-family-sans {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+        }
+
+        /* Demo Cards */
+        .demo-card {
+            background: linear-gradient(135deg, #faf6ef 0%, #f4ede0 100%);
+            border: 1.5px solid #ecdcc6;
+            border-radius: 12px;
+            padding: 24px;
+            margin: 16px 0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            color: #7a5c3a;
+            font-size: 0.9rem;
+            border-top: 1px solid #ecdcc6;
+            margin-top: 60px;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+            }
+
+            header {
+                padding: 40px 20px;
+            }
+
+            header h1 {
+                font-size: 2rem;
+            }
+
+            section {
+                padding: 24px;
+            }
+
+            .title-h1-size {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Typography Guide</h1>
+        <p>Kaly's Pizzeria Font Sizes, Styles & Colors</p>
+    </header>
+
+    <div class="container">
+        <!-- TITLES SECTION -->
+        <section>
+            <h2>🎨 Top 10 Font Titles</h2>
+            <div class="title-grid">
+                <div class="title-item">
+                    <span class="title-label">H1 - Main Heading / Hero Title</span>
+                    <div class="title-example h1-size">Fresh Pizzas Made <span style="font-style: italic; color: #c0522a;">Live</span> at Your Event</div>
+                    <div class="title-specs">Font: Fraunces | Size: clamp(2.5rem, 5.5vw, 4rem) | Weight: 500 | Line Height: 1.1</div>
+                </div>
+
+                <div class="title-item">
+                    <span class="title-label">H2 - Section Title</span>
+                    <div class="title-example h2-size">Pick Your Pizza Experience</div>
+                    <div class="title-specs">Font: Fraunces | Size: clamp(1.75rem, 4vw, 2.75rem) | Weight: 500 | Line Height: 1.18</div>
+                </div>
+
+                <div class="title-item">
+                    <span class="title-label">H3 - Subsection Title</span>
+                    <div class="title-example h3-size">About Kaly's</div>
+                    <div class="title-specs">Font: Fraunces | Size: 1.75rem | Weight: 500 | Line Height: 1.2</div>
+                </div>
+
+                <div class="title-item">
+                    <span class="title-label">H4 - Card Title</span>
+                    <div class="title-example h4-size">Margherita Package</div>
+                    <div class="title-specs">Font: Fraunces | Size: 1.5rem | Weight: 500 | Line Height: 1.2</div>
+                </div>
+
+                <div class="title-item">
+                    <span class="title-label">H5 - Feature Title</span>
+                    <div class="title-example h5-size">Live Pizza Counter</div>
+                    <div class="title-specs">Font: Fraunces | Size: 1.25rem | Weight: 500 | Line Height: 1.2</div>
+                </div>
+
+                <div class="title-item">
+                    <span class="title-label">H6 - Small Title / Label</span>
+                    <div class="title-example h6-size">What's Included</div>
+                    <div class="title-specs">Font: Fraunces | Size: 1.1rem | Weight: 600 | Line Height: 1.2</div>
+                </div>
+
+                <div class="title-item">
+                    <span class="title-label">H7 - Mini Title</span>
+                    <div class="title-example h7-size">Fresh Ingredients</div>
+                    <div class="title-specs">Font: Fraunces | Size: 1rem | Weight: 600 | Line Height: 1.2</div>
+                </div>
+
+                <div class="title-item">
+                    <span class="title-label">H8 - Emphasis Text</span>
+                    <div class="title-example h8-size">Premium Quality Service</div>
+                    <div class="title-specs">Font: Fraunces | Size: 0.95rem | Weight: 600 | Line Height: 1.2</div>
+                </div>
+
+                <div class="title-item">
+                    <span class="title-label">H9 - Secondary Label</span>
+                    <div class="title-example h9-size">Most Popular Choice</div>
+                    <div class="title-specs">Font: Fraunces | Size: 0.9rem | Weight: 600 | Line Height: 1.2</div>
+                </div>
+
+                <div class="title-item">
+                    <span class="title-label">H10 - Tertiary Label</span>
+                    <div class="title-example h10-size">Featured Offer</div>
+                    <div class="title-specs">Font: Fraunces | Size: 0.85rem | Weight: 600 | Line Height: 1.2</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TEXT STYLES SECTION -->
+        <section>
+            <h2>📝 General Text Options</h2>
+            <div class="text-grid">
+                <div class="text-item">
+                    <span class="text-label">Large Body Text (1.1rem)</span>
+                    <div class="text-example text-lg text-normal">Live pizza catering across ECR & OMR, from Adyar to Mahabalipuram. For weddings, corporate events, beach houses, and private parties. Fresh, delicious pizzas made right in front of your guests.</div>
+                    <div class="text-specs">Font: Inter | Size: 1.1rem | Weight: 400 | Line Height: 1.7</div>
+                </div>
+
+                <div class="text-item">
+                    <span class="text-label">Base Body Text (1rem)</span>
+                    <div class="text-example text-base text-normal">Kaly's brings together classic Italian pizza-making principles with the flavours, memories, and instincts we grew up with, to make food that feels honest, warm, and full of heart.</div>
+                    <div class="text-specs">Font: Inter | Size: 1rem | Weight: 400 | Line Height: 1.65</div>
+                </div>
+
+                <div class="text-item">
+                    <span class="text-label">Small Text (0.875rem)</span>
+                    <div class="text-example text-sm text-normal">Every live pizza catering package includes everything you need for a seamless, memorable event.</div>
+                    <div class="text-specs">Font: Inter | Size: 0.875rem | Weight: 400 | Line Height: 1.6</div>
+                </div>
+
+                <div class="text-item">
+                    <span class="text-label">Extra Small Text (0.75rem)</span>
+                    <div class="text-example text-xs text-normal">Service across ECR & OMR. Minimum 20 pizzas per booking.</div>
+                    <div class="text-specs">Font: Inter | Size: 0.75rem | Weight: 400 | Line Height: 1.5</div>
+                </div>
+
+                <div class="text-item">
+                    <span class="text-label">Medium Weight Text</span>
+                    <div class="text-example text-base text-medium">Premium pizza ingredients with authentic Italian recipes</div>
+                    <div class="text-specs">Font: Inter | Size: 1rem | Weight: 500 | Line Height: 1.65</div>
+                </div>
+
+                <div class="text-item">
+                    <span class="text-label">Semibold Weight Text</span>
+                    <div class="text-example text-base text-semibold">Professional pizza makers with years of experience</div>
+                    <div class="text-specs">Font: Inter | Size: 1rem | Weight: 600 | Line Height: 1.65</div>
+                </div>
+
+                <div class="text-item">
+                    <span class="text-label">Bold Weight Text</span>
+                    <div class="text-example text-base text-bold">Live Pizza Counter Setup</div>
+                    <div class="text-specs">Font: Inter | Size: 1rem | Weight: 700 | Line Height: 1.65</div>
+                </div>
+
+                <div class="text-item">
+                    <span class="text-label">Italic Text</span>
+                    <div class="text-example text-base italic-example">Good food does not have to be complicated to be memorable</div>
+                    <div class="text-specs">Font: Fraunces | Size: 1rem | Weight: 400 | Style: Italic</div>
+                </div>
+
+                <div class="text-item">
+                    <span class="text-label">Serif Font (Display)</span>
+                    <div class="text-example text-base font-family-serif">Elegance in Simplicity</div>
+                    <div class="text-specs">Font: Fraunces (Serif) | Size: 1rem | Weight: 500</div>
+                </div>
+
+                <div class="text-item">
+                    <span class="text-label">Sans-serif Font (Body)</span>
+                    <div class="text-example text-base font-family-sans">Clean and Modern Typography</div>
+                    <div class="text-specs">Font: Inter (Sans-serif) | Size: 1rem | Weight: 400</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- COLOR SECTION -->
+        <section>
+            <h2>🎨 Color Palette</h2>
+            <div style="display: flex; flex-wrap: wrap; gap: 16px; margin-top: 24px;">
+                <div class="color-swatch">
+                    <div class="color-box" style="background: #faf6ef; border: 2px solid #c0522a;"></div>
+                    <div class="color-info">
+                        <span class="color-info-name">Cream</span>
+                        <span class="color-info-hex">#faf6ef</span>
+                    </div>
+                </div>
+
+                <div class="color-swatch">
+                    <div class="color-box" style="background: #f4ede0;"></div>
+                    <div class="color-info">
+                        <span class="color-info-name">Cream Mid</span>
+                        <span class="color-info-hex">#f4ede0</span>
+                    </div>
+                </div>
+
+                <div class="color-swatch">
+                    <div class="color-box" style="background: #ecdcc6;"></div>
+                    <div class="color-info">
+                        <span class="color-info-name">Cream Dark</span>
+                        <span class="color-info-hex">#ecdcc6</span>
+                    </div>
+                </div>
+
+                <div class="color-swatch">
+                    <div class="color-box" style="background: #1c1208;"></div>
+                    <div class="color-info">
+                        <span class="color-info-name">Brown</span>
+                        <span class="color-info-hex">#1c1208</span>
+                    </div>
+                </div>
+
+                <div class="color-swatch">
+                    <div class="color-box" style="background: #3d2910;"></div>
+                    <div class="color-info">
+                        <span class="color-info-name">Brown Mid</span>
+                        <span class="color-info-hex">#3d2910</span>
+                    </div>
+                </div>
+
+                <div class="color-swatch">
+                    <div class="color-box" style="background: #7a5c3a;"></div>
+                    <div class="color-info">
+                        <span class="color-info-name">Brown Light</span>
+                        <span class="color-info-hex">#7a5c3a</span>
+                    </div>
+                </div>
+
+                <div class="color-swatch">
+                    <div class="color-box" style="background: #c0522a;"></div>
+                    <div class="color-info">
+                        <span class="color-info-name">Terracotta</span>
+                        <span class="color-info-hex">#c0522a</span>
+                    </div>
+                </div>
+
+                <div class="color-swatch">
+                    <div class="color-box" style="background: #9e4122;"></div>
+                    <div class="color-info">
+                        <span class="color-info-name">Terracotta Dark</span>
+                        <span class="color-info-hex">#9e4122</span>
+                    </div>
+                </div>
+
+                <div class="color-swatch">
+                    <div class="color-box" style="background: #f0d5c4;"></div>
+                    <div class="color-info">
+                        <span class="color-info-name">Terracotta Light</span>
+                        <span class="color-info-hex">#f0d5c4</span>
+                    </div>
+                </div>
+
+                <div class="color-swatch">
+                    <div class="color-box" style="background: #4a7c59;"></div>
+                    <div class="color-info">
+                        <span class="color-info-name">Green</span>
+                        <span class="color-info-hex">#4a7c59</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TYPOGRAPHY COMBINATIONS -->
+        <section>
+            <h2>🎭 Typography Combinations</h2>
+            <div class="demo-card">
+                <div class="h1-size" style="margin-bottom: 20px;">Welcome to Kaly's</div>
+                <div class="text-lg" style="color: #7a5c3a;">Fresh pizzas made live at your event</div>
+            </div>
+
+            <div class="demo-card">
+                <div class="h2-size" style="margin-bottom: 16px;">Pick Your Pizza Experience</div>
+                <div class="text-base" style="color: #7a5c3a; margin-bottom: 20px;">Three catering packages, each designed for a different kind of event.</div>
+                <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px;">
+                    <div>
+                        <div class="h4-size" style="margin-bottom: 8px;">Margherita</div>
+                        <div class="text-sm" style="color: #7a5c3a;">Simple and classic</div>
+                    </div>
+                    <div>
+                        <div class="h4-size" style="margin-bottom: 8px;">Classic</div>
+                        <div class="text-sm" style="color: #7a5c3a;">Our favourite choice</div>
+                    </div>
+                    <div>
+                        <div class="h4-size" style="margin-bottom: 8px;">Signature</div>
+                        <div class="text-sm" style="color: #7a5c3a;">The full experience</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="demo-card">
+                <div style="display: flex; gap: 24px; align-items: center;">
+                    <div style="flex: 1;">
+                        <div class="h3-size" style="margin-bottom: 12px;">About Kaly's</div>
+                        <div style="font-style: italic; color: #c0522a; margin-bottom: 16px; font-size: 1.1rem;">Good food does not have to be complicated to be memorable</div>
+                        <div class="text-base" style="color: #7a5c3a;">Kaly's brings together classic Italian pizza-making principles with the flavours and instincts we grew up with.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 Kaly's Pizzeria. All typography rights reserved. | For design inquiries, contact hello@kalyspizzeria.com</p>
+        </footer>
+    </div>
+
+</body>
+</html>

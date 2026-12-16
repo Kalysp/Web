@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kaly's - Font Family Selector</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Cinzel:wght@400;500;600;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Raleway:ital,wght@0,400;0,500;0,600;0,700;1,400&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #faf6ef;
+            color: #1c1208;
+            padding: 40px 20px;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 12px;
+            color: #c0522a;
+        }
+
+        header p {
+            font-size: 1rem;
+            color: #7a5c3a;
+        }
+
+        .font-selector {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 16px;
+            margin-bottom: 60px;
+            background: white;
+            padding: 24px;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(28, 18, 8, 0.09);
+        }
+
+        .font-option {
+            padding: 16px;
+            border: 2px solid #ecdcc6;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.22s ease;
+            text-align: center;
+        }
+
+        .font-option:hover {
+            border-color: #c0522a;
+            box-shadow: 0 4px 16px rgba(192, 82, 42, 0.2);
+            transform: translateY(-2px);
+        }
+
+        .font-option.active {
+            background: #c0522a;
+            color: white;
+            border-color: #c0522a;
+        }
+
+        .font-name {
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+            display: block;
+        }
+
+        .font-preview {
+            font-size: 1.5rem;
+            font-weight: 500;
+            line-height: 1.4;
+        }
+
+        /* Font families */
+        .font-fraunces .font-preview { font-family: 'Fraunces', serif; }
+        .font-inter .font-preview { font-family: 'Inter', sans-serif; }
+        .font-playfair .font-preview { font-family: 'Playfair Display', serif; }
+        .font-poppins .font-preview { font-family: 'Poppins', sans-serif; }
+        .font-montserrat .font-preview { font-family: 'Montserrat', sans-serif; }
+        .font-libre .font-preview { font-family: 'Libre Baskerville', serif; }
+        .font-cormorant .font-preview { font-family: 'Cormorant Garamond', serif; }
+        .font-cinzel .font-preview { font-family: 'Cinzel', serif; }
+        .font-crimson .font-preview { font-family: 'Crimson Text', serif; }
+        .font-lora .font-preview { font-family: 'Lora', serif; }
+        .font-raleway .font-preview { font-family: 'Raleway', sans-serif; }
+        .font-dmsans .font-preview { font-family: 'DM Sans', sans-serif; }
+
+        /* Preview Section */
+        .preview-section {
+            background: white;
+            border-radius: 12px;
+            padding: 48px;
+            box-shadow: 0 2px 10px rgba(28, 18, 8, 0.09);
+            border: 1.5px solid #ecdcc6;
+        }
+
+        .preview-title {
+            font-size: 3rem;
+            line-height: 1.2;
+            margin-bottom: 24px;
+            font-weight: 500;
+            color: #1c1208;
+        }
+
+        .preview-title em {
+            font-style: italic;
+            color: #c0522a;
+        }
+
+        .preview-content {
+            font-size: 1.05rem;
+            line-height: 1.8;
+            color: #3d2910;
+            max-width: 800px;
+        }
+
+        .preview-content p {
+            margin-bottom: 16px;
+        }
+
+        .info-box {
+            background: #f4ede0;
+            padding: 16px;
+            border-radius: 8px;
+            margin-top: 24px;
+            font-size: 0.9rem;
+            color: #7a5c3a;
+            border-left: 3px solid #c0522a;
+        }
+
+        .font-label {
+            display: block;
+            font-size: 0.75rem;
+            font-weight: 600;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: #c0522a;
+            margin-bottom: 32px;
+        }
+
+        @media (max-width: 768px) {
+            .preview-section {
+                padding: 24px;
+            }
+
+            .preview-title {
+                font-size: 2rem;
+            }
+
+            .preview-content {
+                font-size: 0.95rem;
+            }
+
+            header h1 {
+                font-size: 1.75rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>🍕 Kaly's Font Selector</h1>
+            <p>Choose your preferred font family for headings</p>
+        </header>
+
+        <!-- FONT SELECTOR -->
+        <div class="font-selector" id="fontSelector">
+            <div class="font-option font-fraunces active" data-font="Fraunces">
+                <span class="font-name">Fraunces</span>
+                <div class="font-preview">Fresh Pizzas</div>
+            </div>
+            <div class="font-option font-playfair" data-font="Playfair Display">
+                <span class="font-name">Playfair</span>
+                <div class="font-preview">Fresh Pizzas</div>
+            </div>
+            <div class="font-option font-cormorant" data-font="Cormorant Garamond">
+                <span class="font-name">Cormorant</span>
+                <div class="font-preview">Fresh Pizzas</div>
+            </div>
+            <div class="font-option font-cinzel" data-font="Cinzel">
+                <span class="font-name">Cinzel Roman</span>
+                <div class="font-preview">Fresh Pizzas</div>
+            </div>
+            <div class="font-option font-crimson" data-font="Crimson Text">
+                <span class="font-name">Crimson</span>
+                <div class="font-preview">Fresh Pizzas</div>
+            </div>
+            <div class="font-option font-libre" data-font="Libre Baskerville">
+                <span class="font-name">Libre</span>
+                <div class="font-preview">Fresh Pizzas</div>
+            </div>
+            <div class="font-option font-lora" data-font="Lora">
+                <span class="font-name">Lora</span>
+                <div class="font-preview">Fresh Pizzas</div>
+            </div>
+            <div class="font-option font-poppins" data-font="Poppins">
+                <span class="font-name">Poppins</span>
+                <div class="font-preview">Fresh Pizzas</div>
+            </div>
+            <div class="font-option font-montserrat" data-font="Montserrat">
+                <span class="font-name">Montserrat</span>
+                <div class="font-preview">Fresh Pizzas</div>
+            </div>
+            <div class="font-option font-raleway" data-font="Raleway">
+                <span class="font-name">Raleway</span>
+                <div class="font-preview">Fresh Pizzas</div>
+            </div>
+            <div class="font-option font-dmsans" data-font="DM Sans">
+                <span class="font-name">DM Sans</span>
+                <div class="font-preview">Fresh Pizzas</div>
+            </div>
+            <div class="font-option font-inter" data-font="Inter">
+                <span class="font-name">Inter</span>
+                <div class="font-preview">Fresh Pizzas</div>
+            </div>
+        </div>
+
+        <!-- PREVIEW SECTION -->
+        <div class="preview-section">
+            <span class="font-label">Preview with Selected Font</span>
+            
+            <div class="preview-title" id="previewTitle">
+                Fresh Pizzas Made <em>Live</em> at Your Event
+            </div>
+
+            <div class="preview-content" id="previewContent">
+                <p>Live pizza catering across ECR & OMR, from Adyar to Mahabalipuram. For weddings, corporate events, beach houses, and private parties.</p>
+                
+                <p>Kaly's brings together classic Italian pizza-making principles with the flavours, memories, and instincts we grew up with, to make food that feels honest, warm, and full of heart.</p>
+
+                <p>Every live pizza catering package includes everything you need for a seamless, memorable event. Fresh pizzas made right at your venue in front of your guests.</p>
+            </div>
+
+            <div class="info-box">
+                <strong>Selected Font:</strong> <span id="selectedFont">Fraunces</span> | 
+                <strong>Family Type:</strong> <span id="familyType">Serif</span>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const fontOptions = document.querySelectorAll('.font-option');
+        const previewTitle = document.getElementById('previewTitle');
+        const previewContent = document.getElementById('previewContent');
+        const selectedFontDisplay = document.getElementById('selectedFont');
+        const familyTypeDisplay = document.getElementById('familyType');
+
+        const fontConfig = {
+            'Fraunces': { family: "'Fraunces', serif", type: 'Serif' },
+            'Playfair Display': { family: "'Playfair Display', serif", type: 'Serif' },
+            'Cormorant Garamond': { family: "'Cormorant Garamond', serif", type: 'Serif - Elegant' },
+            'Cinzel': { family: "'Cinzel', serif", type: 'Serif - Roman' },
+            'Crimson Text': { family: "'Crimson Text', serif", type: 'Serif - Classic' },
+            'Libre Baskerville': { family: "'Libre Baskerville', serif", type: 'Serif - Timeless' },
+            'Lora': { family: "'Lora', serif", type: 'Serif - Calligraphic' },
+            'Poppins': { family: "'Poppins', sans-serif", type: 'Sans-serif - Modern' },
+            'Montserrat': { family: "'Montserrat', sans-serif", type: 'Sans-serif - Bold' },
+            'Raleway': { family: "'Raleway', sans-serif", type: 'Sans-serif - Elegant' },
+            'DM Sans': { family: "'DM Sans', sans-serif", type: 'Sans-serif - Geometric' },
+            'Inter': { family: "'Inter', sans-serif", type: 'Sans-serif - Clean' }
+        };
+
+        fontOptions.forEach(option => {
+            option.addEventListener('click', () => {
+                // Remove active class from all
+                fontOptions.forEach(opt => opt.classList.remove('active'));
+                // Add active class to clicked option
+                option.classList.add('active');
+
+                const selectedFont = option.dataset.font;
+                const fontFamily = fontConfig[selectedFont].family;
+                const familyType = fontConfig[selectedFont].type;
+
+                // Update preview
+                previewTitle.style.fontFamily = fontFamily;
+                previewContent.style.fontFamily = fontFamily;
+
+                // Update info
+                selectedFontDisplay.textContent = selectedFont;
+                familyTypeDisplay.textContent = familyType;
+            });
+        });
+    </script>
+
+</body>
+</html>
