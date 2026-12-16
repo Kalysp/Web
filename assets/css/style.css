@@ -379,9 +379,10 @@ section.section-sm { padding: var(--section-py-sm) 0; }
   top: 0;
   z-index: 100;
   background: transparent;
-  height: var(--nav-h);
+  /* Tall enough to cover the logo, which is 88px and dropped 20px */
+  height: calc(var(--nav-h) / 2 + 64px);
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   transition: box-shadow var(--transition);
 }
 .site-header.scrolled {
@@ -396,6 +397,7 @@ section.section-sm { padding: var(--section-py-sm) 0; }
   align-items: center;
   justify-content: space-between;
   width: 100%;
+  height: var(--nav-h);
   max-width: var(--container);
   margin: 0 auto;
   padding: 0 var(--gutter);
