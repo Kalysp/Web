@@ -208,7 +208,7 @@
 html { scroll-behavior: smooth; font-size: 16px; -webkit-text-size-adjust: 100%; }
 body {
   font-family: var(--font-body);
-  background: linear-gradient(135deg, rgba(28, 18, 8, 0.85), rgba(192, 82, 42, 0.75)), url('/Web/assets/images/hero-pizza-oven.jpg') center/cover fixed no-repeat;
+  background: url('/Web/assets/images/hero-pizza-oven.jpg') center/cover fixed no-repeat;
   color: var(--brown);
   line-height: 1.65;
   min-height: 100vh;
@@ -279,6 +279,7 @@ section.section-sm { padding: var(--section-py-sm) 0; }
 
 /* Background for packages section with pizza oven image */
 .bg-pizza-menu {
+  background: transparent;
   position: relative;
 }
 
@@ -369,7 +370,7 @@ section.section-sm { padding: var(--section-py-sm) 0; }
   position: sticky;
   top: 0;
   z-index: 100;
-  background: linear-gradient(135deg, rgba(28, 18, 8, 0.85), rgba(192, 82, 42, 0.75)), url('/Web/assets/images/hero-pizza-oven.jpg') center/cover fixed no-repeat;
+  background: transparent;
   height: var(--nav-h);
   display: flex;
   align-items: center;
