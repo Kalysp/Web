@@ -775,12 +775,23 @@ section.section-sm { padding: var(--section-py-sm) 0; }
 }
 
 /* 15. REVIEWS */
-.reviews-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
+.reviews-carousel {
+  overflow: hidden;
+  padding: 8px 0 16px;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+          mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
 }
+.reviews-track {
+  display: flex;
+  width: max-content;
+  animation: reviewsScroll 40s linear infinite;
+}
+.reviews-carousel:hover .reviews-track { animation-play-state: paused; }
+.reviews-set { display: flex; }
 .review-card {
+  flex: 0 0 340px;
+  width: 340px;
+  margin-right: 20px;
   background: var(--white);
   border-radius: var(--radius-md);
   padding: 28px 24px;
@@ -789,6 +800,13 @@ section.section-sm { padding: var(--section-py-sm) 0; }
   display: flex;
   flex-direction: column;
   gap: 12px;
+}
+@keyframes reviewsScroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .reviews-track { animation: none; }
 }
 .review-stars { color: #f5a623; font-size: .9rem; letter-spacing: 2px; }
 .review-text {
@@ -1569,7 +1587,6 @@ select.form-control {
   .hero-image { aspect-ratio: 16/9; max-width: 600px; }
   .hero-title { font-size: clamp(2rem, 5vw, 3rem); }
   .packages-grid { grid-template-columns: repeat(2, 1fr); }
-  .reviews-grid { grid-template-columns: repeat(2, 1fr); }
   .about-content { grid-template-columns: 1fr; gap: 40px; }
   .footer-inner { grid-template-columns: 1fr 1fr; gap: 36px; }
   .post-content-wrap { grid-template-columns: 1fr; }
@@ -1594,7 +1611,7 @@ select.form-control {
 
   .clarity-items { grid-template-columns: repeat(2, 1fr); }
   .packages-grid { grid-template-columns: 1fr; }
-  .reviews-grid { grid-template-columns: 1fr; }
+  .review-card { flex-basis: 280px; width: 280px; }
   .support-cards { grid-template-columns: 1fr; }
   .inclusions-list { grid-template-columns: 1fr; }
   .usecase-grid { grid-template-columns: 1fr; }
