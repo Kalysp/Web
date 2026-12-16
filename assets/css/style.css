@@ -1405,6 +1405,9 @@ select.form-control {
   display: flex; align-items: flex-start; gap: 10px;
   font-size: .875rem; opacity: .7; margin-bottom: 10px; line-height: 1.5;
 }
+.footer-hours { margin-top: 20px; font-size: .875rem; opacity: .7; }
+.footer-hours .footer-col-title { margin-bottom: 8px; }
+.footer-hours-row { display: flex; justify-content: space-between; gap: 16px; padding: 3px 0; }
 .footer-bottom {
   border-top: 1px solid rgba(250,246,239,.1);
   padding-top: 24px;
