@@ -279,9 +279,7 @@ section.section-sm { padding: var(--section-py-sm) 0; }
 
 /* Background for packages section with pizza oven image */
 .bg-pizza-menu {
-  background: 
-    linear-gradient(135deg, rgba(28, 18, 8, 0.0), rgba(192, 82, 42, 0.0)),
-    url('/Web/assets/images/hero-pizza-oven.jpg') center/cover fixed no-repeat;
+  background: url('/Web/assets/images/hero-pizza-oven.jpg') center/cover fixed no-repeat !important;
   position: relative;
 }
 
