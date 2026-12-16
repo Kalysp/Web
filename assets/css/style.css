@@ -346,14 +346,14 @@ section.section-sm { padding: var(--section-py-sm) 0; }
   position: sticky;
   top: 0;
   z-index: 100;
-  background: var(--cream);
-  border-bottom: 1px solid var(--cream-dark);
+  background: linear-gradient(135deg, rgba(28, 18, 8, 0.85), rgba(192, 82, 42, 0.75)), url('/Web/assets/images/hero-pizza-oven.jpg') center/cover fixed no-repeat;
+  border-bottom: 2px solid var(--cream);
   height: var(--nav-h);
   display: flex;
   align-items: center;
   transition: box-shadow var(--transition);
 }
-.site-header.scrolled { box-shadow: var(--shadow-sm); }
+.site-header.scrolled { box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3); }
 
 .nav-inner {
   display: flex;
@@ -382,18 +382,27 @@ section.section-sm { padding: var(--section-py-sm) 0; }
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 2px;
+  gap: 8px;
 }
 .nav-links a {
   font-size: .875rem;
   font-weight: 500;
-  color: var(--brown-mid);
+  color: var(--white);
   padding: 8px 14px;
   border-radius: var(--radius-sm);
-  transition: color var(--transition), background var(--transition);
+  border: 2px solid var(--white);
+  transition: all var(--transition);
+  background: transparent;
 }
-.nav-links a:hover { color: var(--brown); background: var(--cream-mid); }
-.nav-links a.active { color: var(--terracotta); }
+.nav-links a:hover { 
+  background: rgba(250, 246, 239, 0.1);
+  border-color: var(--cream);
+}
+.nav-links a.active { 
+  color: var(--terracotta);
+  border-color: var(--terracotta);
+  background: rgba(250, 246, 239, 0.05);
+}
 
 .nav-cta { margin-left: 12px; }
 
@@ -412,7 +421,7 @@ section.section-sm { padding: var(--section-py-sm) 0; }
   display: block;
   width: 22px;
   height: 2px;
-  background: var(--brown);
+  background: var(--white);
   border-radius: 2px;
   transition: all var(--transition);
 }
