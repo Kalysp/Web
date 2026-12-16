@@ -279,7 +279,7 @@ section.section-sm { padding: var(--section-py-sm) 0; }
 
 /* Background for packages section with pizza oven image */
 .bg-pizza-menu {
-  background: transparent;
+  background: url('/Web/assets/images/hero-pizza-oven.jpg') center/cover fixed no-repeat;
   position: relative;
 }
 
