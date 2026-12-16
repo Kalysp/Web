@@ -120,6 +120,15 @@
   }
 }
 
+@keyframes pizzaSpin {
+  0% {
+    transform: rotateZ(0deg);
+  }
+  100% {
+    transform: rotateZ(360deg);
+  }
+}
+
 @keyframes fadeOutLoading {
   from {
     opacity: 1;
@@ -172,7 +181,7 @@
 
 .pizza {
   font-size: 3rem;
-  animation: pizzaBounce 1.4s ease-in-out infinite;
+  animation: pizzaSpin 2s linear infinite;
 }
 
 .pizza:nth-child(1) { animation-delay: 0s; }
