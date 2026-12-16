@@ -208,10 +208,18 @@
 html { scroll-behavior: smooth; font-size: 16px; -webkit-text-size-adjust: 100%; }
 body {
   font-family: var(--font-body);
-  background: linear-gradient(rgba(28, 18, 8, 0.8), rgba(28, 18, 8, 0.8)), url('/Web/assets/images/hero-pizza-oven.jpg') center/cover fixed no-repeat;
+  background: #1c1208;
   color: var(--brown);
   line-height: 1.65;
   min-height: 100vh;
+}
+/* One fixed image + flat shade shared by the header, hero and menu sections */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(rgba(28, 18, 8, 0.8), rgba(28, 18, 8, 0.8)), url('/Web/assets/images/hero-pizza-oven.jpg') center/cover no-repeat;
 }
 img, video { max-width: 100%; display: block; }
 a { color: inherit; text-decoration: none; }
@@ -370,7 +378,7 @@ section.section-sm { padding: var(--section-py-sm) 0; }
   position: sticky;
   top: 0;
   z-index: 100;
-  background: linear-gradient(rgba(28, 18, 8, 0.8), rgba(28, 18, 8, 0.8)), url('/Web/assets/images/hero-pizza-oven.jpg') center/cover fixed no-repeat;
+  background: transparent;
   height: var(--nav-h);
   display: flex;
   align-items: center;
